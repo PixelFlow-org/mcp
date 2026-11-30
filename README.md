@@ -1,6 +1,6 @@
 # PixelFlow MCP Server
 
-PixelFlow is server-side conversion tracking for Meta, Google Ads, TikTok, ChatGPT Ads, Pinterest, Reddit, and Snapchat. No tag manager, and no developer needed.
+PixelFlow is server-side conversion tracking for Facebook, Google Ads, TikTok, ChatGPT Ads, Pinterest, Reddit, and Snapchat. No tag manager, and no developer needed.
 
 The MCP server lets your AI agent do two things from the chat:
 
@@ -57,8 +57,6 @@ The full description, hints, arguments, and result fields of every tool are in [
 
 ## Claude
 
-Guide: https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp
-
 Connect:
 
 1. In Claude, click Customize, then Connectors, then Add, then Add custom connector.
@@ -74,9 +72,7 @@ Start:
 
 Custom connectors work on every Claude plan (free plans are limited to one). On Team and Enterprise plans an owner adds the connector first, under Organization settings, then Connectors.
 
-## Claude Code
-
-Guide: https://code.claude.com/docs/en/mcp
+## Claude Code CLI
 
 Connect:
 
@@ -95,43 +91,41 @@ Start:
 1. In Claude Code, type / and pick setup_tracking, then send it. That menu item already selects PixelFlow, so you do not need to name it.
 2. If setup_tracking is not in the menu, paste the setup prompt from https://pixelflow.so/features/mcp into the chat.
 
-## ChatGPT
+## ChatGPT & Codex
 
-Guide: https://developers.openai.com/api/docs/mcp
-
-Connect:
-
-1. In ChatGPT, click Plugins in the left sidebar, then Add, then Add custom MCP server.
-2. Type PixelFlow in the Name field.
-3. Copy and paste https://api.pixelflow.so/mcp into the Connection, Server URL field.
-4. Tick I understand and want to continue, then click Create as a plugin.
-5. Click Continue to PixelFlow. Sign in with your normal PixelFlow login if asked, then click Allow.
-6. In Plugins, search for PixelFlow and open it. Click the Manage icon, then the Permission row, and select Allow all tools.
-
-Start:
-
-1. Open a new chat in ChatGPT.
-2. Paste the setup prompt from https://pixelflow.so/features/mcp into the chat, then send it.
-
-## Codex
+PixelFlow is listed in the ChatGPT plugin directory.
 
 Connect:
 
-1. Open https://chatgpt.com/plugins, then click Add, then Add custom MCP server.
-2. Type PixelFlow in the Name field.
-3. Copy and paste https://api.pixelflow.so/mcp into the Connection, Server URL field.
-4. Tick I understand and want to continue, then click Create as a plugin.
-5. Click Continue to PixelFlow. Sign in with your normal PixelFlow login if asked, then click Allow.
-6. In Plugins, search for PixelFlow and open it. Click the Manage icon, then the Permission row, and select Allow all tools.
+1. In ChatGPT or Codex, click Plugins in the left sidebar, type pixelflow in the search box, and click PixelFlow in the results.
+2. Click Install plugin.
+3. Sign in with your normal PixelFlow login if asked, then tick I recognize and trust this URL, then click Allow.
+4. Optional: click Settings, then Permission, and select Allow all tools.
 
 Start:
 
-1. Open a new chat in Codex.
+1. Open a new chat in ChatGPT or Codex.
 2. Paste the setup prompt from https://pixelflow.so/features/mcp into the chat, then send it.
+
+## Codex CLI
+
+Connect:
+
+1. Open a terminal.
+2. Run:
+
+```
+codex mcp add pixelflow --url https://api.pixelflow.so/mcp
+```
+
+3. Sign in with your normal PixelFlow login in the browser that opens, then click Allow.
+
+Start:
+
+1. Open a new Codex CLI chat.
+2. Paste the setup prompt from [https://pixelflow.so/features/mcp](https://pixelflow.so/features/mcp) into the chat, then send it.
 
 ## Cursor
-
-Guide: https://cursor.com/docs/mcp
 
 Connect:
 
@@ -152,27 +146,7 @@ Start:
 1. Open a new agent chat, type / and pick setup_tracking, then send the message. That menu item already selects PixelFlow, so you do not need to name it.
 2. If setup_tracking is still missing from the menu, paste the setup prompt from https://pixelflow.so/features/mcp into the chat and send it.
 
-## Codex CLI
-
-Connect:
-
-1. Open a terminal.
-2. Run:
-
-```
-codex mcp add pixelflow --url https://api.pixelflow.so/mcp
-```
-
-3. Sign in with your normal PixelFlow login in the browser that opens, then click Allow.
-
-Start:
-
-1. Open a new Codex CLI chat.
-2. Paste the setup prompt from https://pixelflow.so/features/mcp into the chat, then send it.
-
 ## Lovable
-
-Guide: https://docs.lovable.dev/integrations/custom-mcp
 
 Connect:
 
