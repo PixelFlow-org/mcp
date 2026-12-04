@@ -5,7 +5,7 @@ set -eu
 
 cd "$(dirname "$0")"
 
-for plugin in claude openai cursor; do
+for plugin in claude openai cursor hermes; do
   folder="plugins/$plugin"
 
   # Replaced as a whole, so a skill deleted at the root disappears here too.
